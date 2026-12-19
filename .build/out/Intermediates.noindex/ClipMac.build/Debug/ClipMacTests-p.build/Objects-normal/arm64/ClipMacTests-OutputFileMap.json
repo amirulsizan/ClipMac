@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipMacTests-primary.dia",
+    "emit-module-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipMacTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipMacTests-primary-emit-module.dia",
+    "pch" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipMacTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipMacTests-primary.swiftdeps"
+  },
+  "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/sizan/ClipMac/Tests/ClipMacTests/ClipboardStoreTests.swift" : {
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.dia",
+    "index-unit-output-path" : "/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.o",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests.swiftdeps",
+    "swiftmodule" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacTests-p.build/Objects-normal/arm64/ClipboardStoreTests~partial.swiftmodule"
+  }
+}

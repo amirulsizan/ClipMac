@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipMacCore-primary.dia",
+    "emit-module-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipMacCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipMacCore-primary-emit-module.dia",
+    "pch" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipMacCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipMacCore-primary.swiftdeps"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMacCore/ClipItem.swift" : {
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.dia",
+    "index-unit-output-path" : "/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.o",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem.swiftdeps",
+    "swiftmodule" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipItem~partial.swiftmodule"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMacCore/ClipboardStore.swift" : {
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.dia",
+    "index-unit-output-path" : "/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.o",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore.swiftdeps",
+    "swiftmodule" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/ClipboardStore~partial.swiftmodule"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMacCore/DiskPinnedPersistence.swift" : {
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.dia",
+    "index-unit-output-path" : "/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.o",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence.swiftdeps",
+    "swiftmodule" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Debug/ClipMacCore-t.build/Objects-normal/arm64/DiskPinnedPersistence~partial.swiftmodule"
+  }
+}

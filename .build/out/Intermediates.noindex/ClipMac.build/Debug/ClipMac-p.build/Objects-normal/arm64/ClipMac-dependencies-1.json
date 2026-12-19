@@ -1,0 +1,715 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "Accessibility",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-1QWIXNI47WT6I.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AppKit",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-2808FFHV6WEX3.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ClipMacCore",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/Products\/Debug\/ClipMacCore.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ColorSync",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-160YOVPRRC30M.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-UZG55NI7SN8Z.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreAudio",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-WK5NHHHG8SXB.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreData",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-1DJ9DUBKRY4OX.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-56BELOCA0RZX.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreGraphics",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-1HMQW25833NMK.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreImage",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-12K2DY9JCYS2O.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreMedia",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-1RX8Y6XDBD2V3.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreText",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-3VO7O3TFIXFFE.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreTransferable",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-130A1X70GPQ3G.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreVideo",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-MZ0E4LKXQSOK.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CryptoKit",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CryptoKit-EAPE3US3HQCP.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-2UVIAC8E1J2K6.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DataDetection",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-3L7NOY7IWX8L0.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DeveloperToolsSupport",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-2EFWI0YOCGZVF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-WOFVAV9BWQKP.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-3S1KM2UU722TY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-33SZGQQPLT3CI.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ImageIO",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-280EN08GC20MS.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "LocalAuthentication",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/LocalAuthentication-2R2J6UE9JFZIQ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Metal",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-DSV2JKQ1FK1T.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "OSLog",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-A1XZCVR93297.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-2PKR29Y2UFSN6.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-1OBL3OVYYVT3P.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuartzCore",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-35R1M78QYLC8S.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Spatial",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-3W2FLOVSM7VI0.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-1D2G0RJOJEC66.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "SwiftOnoneSupport",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftOnoneSupport-IUDT3RHZX3DB.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUI",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-YLK03D86IUMD.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUICore",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-3W52W5GONC082.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Symbols",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-2JIVYSWLQFT5U.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Synchronization",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-1TBMJD5NJZ8BI.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/System-3L5CQZ4C6IVLH.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-3LGXYUKS9YO7Y.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-2FXGMV31G1WLQ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-27OFM5YNAPHVG.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-XL42H5KHDH60.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-1WJ5OAEN9M1AQ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-1QI48NNGNJZ6P.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-275HHT7MX4538.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-DMK79B8NHDFJ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "os",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/os-1OGYN75BP3J2E.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "simd",
+    "modulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-3BD9U1AD8E4ZM.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-9YTTYOX6P2PPD4D3SBK3M2498.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Accessibility"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/AppKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-6HNIQOV37VN40Z2VQTR3K1EPI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AppKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-2CTEFKDLLU2Q2BJ46T402DWTL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ApplicationServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-BZ5I8DXN7JA9P64AMJVYV8CWT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/cups.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-1EIIUSFD0CC7BJXQTFAE5X2JA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CUPS"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Carbon.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Carbon-DBJIGTG1O5G900YWJOHOS12YQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Carbon"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-7HISMLV1T53CWH858HXGFDDOF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ColorSync"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-87POEZ2Y3X9OOKX4BCYXCSXOC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-47YUA5X7GTCPA7MQW5YGNRVTE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudioTypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreData.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-6S5T0G9SO6YC5FI4YIS6O53F7.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreData"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-E5EV5KJEFDAVJYD7P0PORQU5Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-B8UGFG4CN9AEKLUF73RBMLUC0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreGraphics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-B2ZFXCQMBAEPP28VLI7UBDWE1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreImage"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-7F3OI81ZCDHMHU29KAOH01IQ6.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMedia"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-RPDDZJW3301RW8MMDSHGSLFR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-40NOY3L10W7WRW78SF76N2DNV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreText"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-7XHUUI6OZS1A12SW3LHR1832G.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreTransferable"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-7JT7353TVW1M9LFZYJBFYRIIT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreVideo"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-EL2I1WT7K4R75HS09OW4JCJ2M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-5PW9B7DSETLT33LKSTYA2BR1I.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DataDetection"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-2EXD3HS77HHMF8A7GLZ0XZ2CA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DeveloperToolsSupport"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-8O5XVSJVYYYZM66S8KZR3MP3L.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-EOV3W0KVUI78S425N3E1QP532.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-51DDS20ZTX1XZKH9OR6F35FYF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-4UDAMSBDB30RP2C0SBIVWMT6K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-7OEVIL9KQZKHMD9EW0Y2REJ0M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOSurface"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-3LWORV8GNK37WOIC4UWYOMPXX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ImageIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/LocalAuthentication.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/LocalAuthentication-84IIEDZK89K8D1O6QOKAB1AC4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "LocalAuthentication"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-CM7KP7C57CPE5RGO18LJM0B8W.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-D2NJCOB2ECUZNNJD99U790CBB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Metal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-2X6FAQHKRM5I75C0XEDRCNJ51.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OSLog"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-4B2Y5QS48QTVNWV57EHNCUIIU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-BXA2Q18RXJXRQLY0O0C2KPRS0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OpenGL"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-3Y7GMU0GFUOKB50N3J5DCC88G.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuartzCore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Security-353R5ECPH0HXLS6AZLWO6VI9X.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ServiceManagement.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ServiceManagement-62J1OOC2UO7Z7TUU0EN8FDKL2.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ServiceManagement"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Spatial\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-KXIGW9SQYE8VMJ8DXTUNMXBF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Spatial"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-4L1ESKP75B168T4TQ2QDLXAO1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/SwiftUI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-3VB7SAO0A6D3OSBKLSS2IB36G.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-AO5NBXYPW1I5OSGQ8GJZ2DQ68.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUICore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-5TE2ML1WJVQYPVKN1O3HEUA9Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Symbols"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-EO30PO0EDH3XYAFF6Y0OWVBMS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-B4MT9CT0ZBZ98YZXOWGO03GRU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-EHCBEQYIGZ1VW2IH9IRUYDRH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-7OREE0S51VE8HWJDQCMVI6NEM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-15KJIE9KJKP14L1AT5H2G6VJY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_intrinsics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-8QZA0FHTB94CFR0EAPKUARRV4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-AQRRUHOG4Z6185Q2QO013RL5I.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-6F2C38KKK6DZXODAW3S4N6V38.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-A940D5IOBTN7YHTS9A9PS8IRZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdatomic"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-EAJGMLPT30H9M49AGV6Y3ZRDX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-9WKNGTU9IBQQXB1SU6U1XKABZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-DJUCMM5TTHTX1191IA4S5FBES.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-58GIURBL5V6TBN36V981ZKRQI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_tgmath"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-4G7LO44OQSAM3ZVEKYKPEZJTO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-86A14MWJF2K6BQUK67MRNVGYP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-AAJU2K56XB6UO1YMFRVTCE2X4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-ATTFS8FYL29XM69B1XKGTRD7A.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/launch-AGWND9YVRK543IMCSJHNRQ9LW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-2C90MKNOGKAVIWTDT3VU6KJP2.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-71X9B5UGVJWKM1RQP5EMG7FL5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/os-1FEDPU10V21N4J56E0N05KRPA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-4CXG878OADW3KV072MFC7O3US.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-36FF5UW1HPTFBNU9WAL4PRS7U.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-2YTYAPERFYFOPNFNJ7ZR819VG.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-1OSZM0HSEXMY5OTYPLJBNN5H0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/simd\/module.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-DQT0TG6JB3IG5LJN6EP4K4P6R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "simd"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-9C54O0O23M28MWGC19D6V9IP5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/sizan\/ClipMac\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-BTLPBAR5X17FPVAOESZXP69AX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]

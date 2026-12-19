@@ -1,0 +1,11 @@
+{
+  "/Users/sizan/ClipMac/Sources/ClipMac/AppDelegate.swift" : {
+    "abi-baseline-json" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac.abi.json",
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.dia",
+    "swiftdoc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac.swiftdoc",
+    "swiftmodule" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac.swiftmodule",
+    "swiftsourceinfo" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac.swiftsourceinfo"
+  }
+}

@@ -1,0 +1,4 @@
+module ClipMacCore {
+header "ClipMacCore-Swift.h"
+export *
+}

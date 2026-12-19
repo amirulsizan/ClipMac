@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'ClipMacTests-product' in project 'ClipMac'
+➜ Dependency on target 'ClipMacTests-product' in project 'ClipMac' via transitive dependency through 'ClipMacTests-test-runner'
+➜ Explicit dependency on target 'ClipMac-product' in project 'ClipMac'
+➜ Explicit dependency on target 'ClipMacCore' in project 'ClipMac'
+Target 'ClipMac-product' in project 'ClipMac'
+➜ Explicit dependency on target 'ClipMacCore' in project 'ClipMac'
+Target 'ClipMacTests-product' in project 'ClipMac'
+➜ Explicit dependency on target 'ClipMacCore' in project 'ClipMac'
+Target 'ClipMacCore' in project 'ClipMac' (no dependencies)

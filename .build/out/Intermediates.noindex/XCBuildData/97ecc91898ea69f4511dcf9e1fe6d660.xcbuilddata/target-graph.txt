@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'ClipMac-product' in project 'ClipMac'
+➜ Explicit dependency on target 'ClipMacCore' in project 'ClipMac'
+Target 'ClipMac-product' in project 'ClipMac'
+➜ Explicit dependency on target 'ClipMacCore' in project 'ClipMac'
+Target 'ClipMacCore' in project 'ClipMac' (no dependencies)

@@ -1,0 +1,46 @@
+{
+  "" : {
+    "const-values" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.swiftconstvalues",
+    "dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.d",
+    "diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.dia",
+    "emit-module-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary-emit-module.dia",
+    "pch" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipMac-primary.swiftdeps"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/AppDelegate.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/AppDelegate.o"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/ClipboardMonitor.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipboardMonitor.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipboardMonitor.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipboardMonitor.o"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/ClipboardPopupView.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipboardPopupView.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipboardPopupView.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/ClipboardPopupView.o"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/FloatingPanel.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/FloatingPanel.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/FloatingPanel.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/FloatingPanel.o"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/GlobalHotKey.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/GlobalHotKey.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/GlobalHotKey.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/GlobalHotKey.o"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/PopupViewModel.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/PopupViewModel.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/PopupViewModel.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/PopupViewModel.o"
+  },
+  "/Users/sizan/ClipMac/Sources/ClipMac/main.swift" : {
+    "index-unit-output-path" : "/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/sizan/ClipMac/.build/out/Intermediates.noindex/ClipMac.build/Release/ClipMac-p.build/Objects-normal/arm64/main.o"
+  }
+}
